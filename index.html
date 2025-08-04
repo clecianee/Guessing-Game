@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cleciane Oliveira Silva</title>
+</head>
+
+<body>
+  <h1>Guess a number between 1 and 10</h1>
+  <p>Enter your guess:</p>
+  <input type="number" id="guessInput" min="1" max="10" />
+  <button onclick="checkGuess()">Send</button>
+
+  <p id="feedback"></p>
+  <p id="guessCount"></p>
+
+  <div id="playAgainSection" style="display: none;">
+    <p>Do you want to play again? (yes or no)</p>
+    <input type="text" id="playAgainInput" />
+    <button onclick="playAgain()">Send</button>
+    <p id="playAgainError" style="color: red;"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
